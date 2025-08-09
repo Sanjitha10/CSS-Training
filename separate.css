@@ -1,0 +1,57 @@
+body{
+    background-image: url(./pink3.jpg);
+    /* display: inline-block; */
+    display: table;
+    margin: 30px;
+    /* margin: top right bottom left; */
+    /* margin: 30px 30px 30px 30px; */
+}
+.boss1{
+    background-color:rgb(238, 184, 130);
+    color: darkblue;
+    box-shadow:darkblue;
+    border-radius: 10px;
+    border-style: double;
+    padding: 10px;
+    font-size: larger;
+    font-style: italic;
+    /* background: linear-gradient(to right, pink,blue); */
+}
+#boss2{
+    background-color:tomato;
+    color: black;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(./IMG-20240320-WA0003.jpg);
+    background-attachment: fixed;
+    padding: 40px;
+    font-variant: small-caps;
+    background: linear-gradient(skyblue,orange);
+    /* background: linear-gradient(to right, pink,blue); */
+    margin: 20px;
+    border-radius: 20px;
+}
+.button{
+    text-decoration: none;
+    color:blue;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left: 35%;
+}
+.button:hover{
+    background-color: blue;
+    color:black;
+}
+.linkboss{
+    text-decoration: none;
+    color:pink;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: black;
+    margin-left: 25%;
+}
+.linkboss:hover{
+    background-color: pink;
+    color: black;
+}
